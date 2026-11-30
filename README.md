@@ -2,9 +2,29 @@
 
 **Estudante de Sistemas de Informação (UFV) | Estagiário de TI | Desenvolvimento e Automação de Processos**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-paulorobcarvalho-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulorobcarvalho/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Conversar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5532988927451)
-[![Email](https://img.shields.io/badge/Email-paulorcarvalhossilva@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulorcarvalhossilva@gmail.com)
+<p align="center">
+<a href="https://wa.me/5532988927451">
+<img
+alt="whatsapp"
+title="Fale comigo no WhatsApp"
+src="https://img.shields.io/badge/Fale%20comigo-488207?style=for-the-badge&logo=whatsapp&logoColor=white"
+/>
+</a>
+<a href="https://www.linkedin.com/in/paulorobcarvalho/">
+<img
+alt="linkedin"
+title="Conecte-se comigo no LinkedIn"
+src="https://custom-icon-badges.demolab.com/badge/Veja%20meu%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white"
+/>
+</a>
+<a href="https://github.com/PauloRobertoCarvalh">
+<img
+alt="github"
+title="Me siga no GitHub"
+src="https://img.shields.io/badge/PauloRobertoCarvalh-9D00FF?style=for-the-badge&logo=github&logoColor=white"
+/>
+</a>
+</p>
 
 ## 👋 Sobre mim
 
