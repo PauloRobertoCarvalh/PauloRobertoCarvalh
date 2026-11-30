@@ -102,6 +102,46 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javasc
 />
 <img
 align="left"
+alt="TypeScript"
+title="TypeScript"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+/>
+<img
+align="left"
+alt="FastAPI"
+title="FastAPI"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg"
+/>
+<img
+align="left"
+alt="Next.js"
+title="Next.js"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.simpleicons.org/nextdotjs/white"
+/>
+<img
+align="left"
+alt="React"
+title="React"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+/>
+<img
+align="left"
+alt="Tailwind CSS"
+title="Tailwind CSS"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+/>
+<img
+align="left"
 alt="Figma"
 title="Figma"
 width="30px"
@@ -131,6 +171,22 @@ title="Make"
 width="30px"
 style="padding-right: 10px;"
 src="https://cdn.simpleicons.org/make"
+/>
+<img
+align="left"
+alt="n8n"
+title="n8n"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.simpleicons.org/n8n"
+/>
+<img
+align="left"
+alt="Supabase"
+title="Supabase"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg"
 />
 <img
 align="left"
