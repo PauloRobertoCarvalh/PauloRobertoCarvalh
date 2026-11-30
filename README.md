@@ -28,7 +28,7 @@ src="https://img.shields.io/badge/PauloRobertoCarvalh-9D00FF?style=for-the-badge
 
 ## 👋 Sobre mim
 
-Sou Paulo Roberto Carvalho, estudante de **Sistemas de Informação na Universidade Federal de Viçosa (UFV)**, com formatura prevista para 2026, e moro em São João del-Rei, MG.
+Sou Paulo Roberto Carvalho, estudante de **Sistemas de Informação na Universidade Federal de Viçosa (UFV)**, com formatura prevista para dezembro de 2026, e moro em São João del-Rei, MG.
 
 Desde agosto de 2025 sou **Estagiário de TI na BLOB WEB**, onde desenvolvo aplicações web, sites e landing pages e estruturo automações comerciais, integrando plataformas, CRMs e canais de atendimento (WhatsApp, Instagram e e-mail) por meio de APIs e Webhooks.
 
