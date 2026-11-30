@@ -28,7 +28,7 @@ src="https://img.shields.io/badge/PauloRobertoCarvalh-9D00FF?style=for-the-badge
 
 ## 👋 Sobre mim
 
-Sou Paulo Roberto Carvalho, estudante de **Sistemas de Informação na Universidade Federal de Viçosa (UFV)**, com formatura prevista para dezembro de 2026, e moro em São João del-Rei, MG.
+Sou Paulo Roberto Carvalho, estudante de **Sistemas de Informação na Universidade Federal de Viçosa (UFV)**, com formatura prevista para 2026, e moro em São João del-Rei, MG.
 
 Desde agosto de 2025 sou **Estagiário de TI na BLOB WEB**, onde desenvolvo aplicações web, sites e landing pages e estruturo automações comerciais, integrando plataformas, CRMs e canais de atendimento (WhatsApp, Instagram e e-mail) por meio de APIs e Webhooks.
 
@@ -48,34 +48,140 @@ Desde agosto de 2025 sou **Estagiário de TI na BLOB WEB**, onde desenvolvo apli
 - [**JogoBuzzinho**](https://github.com/PauloRobertoCarvalh/JogoBuzzinho) (Python/POO): jogo inspirado em Space Invaders.
 - [**projeto-android**](https://github.com/PauloRobertoCarvalh/projeto-android) e [**projeto-cordel**](https://github.com/PauloRobertoCarvalh/projeto-cordel) (HTML5 e CSS3): projetos de estudo de front-end.
 
-## 🛠️ Tecnologias
+---
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+### 💻 Linguagens e Tecnologias
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+<img
+align="left"
+alt="C"
+title="C"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
+/>
+<img
+align="left"
+alt="C#"
+title="C#"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+/>
+<img
+align="left"
+alt="HTML5"
+title="HTML5"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+/>
+<img
+align="left"
+alt="CSS3"
+title="CSS3"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+/>
+<img
+align="left"
+alt="Python"
+title="Python"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+/>
+<img
+align="left"
+alt="JavaScript"
+title="JavaScript"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+/>
+<img
+align="left"
+alt="Figma"
+title="Figma"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"
+/>
+<img
+align="left"
+alt="WordPress"
+title="WordPress"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg"
+/>
+<img
+align="left"
+alt="Git"
+title="Git"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+/>
+<img
+align="left"
+alt="Make"
+title="Make"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.simpleicons.org/make"
+/>
+<img
+align="left"
+alt="PostgreSQL"
+title="PostgreSQL"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+/>
+<img
+align="left"
+alt="JSON"
+title="JSON"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg"
+/>
+<img
+align="left"
+alt="Slack"
+title="Slack"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg"
+/>
+<img
+align="left"
+alt="Notion"
+title="Notion"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg"
+/>
+<img
+align="left"
+alt="Docker"
+title="Docker"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+/>
+<img
+align="left"
+alt="Redis"
+title="Redis"
+width="30px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"
+/>
+<br/>
+<br/>
 
 **Automação e integração:** APIs, Webhooks, Evolution API, Chatwoot, Manychat, RD Station, Brevo, Tintim e CRMs.
 
