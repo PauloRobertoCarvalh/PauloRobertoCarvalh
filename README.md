@@ -236,7 +236,7 @@ width="30px"
 style="padding-right: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"
 />
-<br/>
+<br clear="all"/>
 <br/>
 
 **Automação e integração:** APIs, Webhooks, Evolution API, Chatwoot, Manychat, RD Station, Brevo, Tintim e CRMs.
